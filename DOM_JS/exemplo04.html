@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom 4</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <button id="meuBotao" onclick="adicionarParagrafo()">Adicionar parágrafo</button>
+
+    <script>
+        function adicionarParagrafo(){
+        //Cria um novo elemento p
+        var p = document.createElement("p");
+        
+        //Define o conteúdo do elemento
+        p.textContent = "Este é um novo parágrafo!";
+
+        //Adiciona o elemento á página, como último filho do elemento body
+        document.body.appendChild(p);
+        }
+    </script>
+    
+</body>
+</html>

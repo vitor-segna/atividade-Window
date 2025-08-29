@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom 5</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <button id="meuBotao" onclick="adicionarTexto()">Adicionar texto</button>
+    
+    <script>
+      function adicionarTexto(){
+      //Cria um novo nó de texto
+      var text = document.createTextNode("Este é um novo texto!");
+      
+      //Adiciona o nó de texto á página
+      document.body.appendChild(text);
+      }
+    </script>
+     
+</body>
+</html>

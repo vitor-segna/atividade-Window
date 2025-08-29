@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 2</title>
+    <style>
+        .verdis{
+            background-color: rgb(7, 187, 37);
+        }
+        .tab{
+            border: 3px solid gray;
+        }
+        .body{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        window.onload = function(){
+        var green = document.querySelectorAll(".tab tbody tr");
+        for (var i = 0; i < green.length; i += 2)
+        green[i].className = "verdis";    
+        };
+    </script>
+      
+     <table class="tab">
+         <thead>
+         <tr>
+         <th>NOMES</th>
+         <th>NOTAS</th>  
+         <th>FALTAS</th> 
+         <th>SITUAÇÕES</th>
+         </tr>   
+         </thead>   
+         <tbody>
+         <tr>
+         <td>Carlos</td>
+         <td>10.00</td>  
+         <td>2</td>
+         <td>Aprovado</td> 
+         </tr>
+         <tr>
+         <td>Juliana</td>
+         <td>7.00</td> 
+         <td>0</td>
+         <td>Aprovado</td>  
+         </tr>   
+         <tr>
+         <td>Marcos</td>
+         <td>5.00</td>
+         <td>4</td>
+         <td>Exame</td>   
+         </tr>
+         <tr>
+         <td>Nadir</td>
+         <td>4.00</td>   
+         <td>8</td>
+         <td>Reprovado</td>
+         </tr>
+         <tr>
+         <td>Benedito</td>
+         <td>2.50</td>
+         <td>10</td>
+         <td>Reprovado</td>   
+         </tr>
+         <tr>
+         <td>Mauricio</td>
+         <td>8.50</td>
+         <td>0</td>
+         <td>Aprovado</td>   
+         </tr>
+         <tr>
+         <td>Tulio</td>
+         <td>3.00</td>
+         <td>6</td>
+         <td>Reprovado</td>
+         </tr>
+         <tr>
+         <td>Odair</td>
+         <td>6.50</td>
+         <td>4</td>
+         <td>Exame</td>
+         </tr>
+         <tr>
+         <td>Yan</td>
+         <td>7.50</td>
+         <td>0</td>
+         <td>Aprovado</td>
+         </tr>
+</tbody>
+</body>
+</html>
